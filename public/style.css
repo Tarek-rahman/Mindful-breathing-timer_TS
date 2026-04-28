@@ -1,0 +1,21 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #9ba625;
+  overflow: hidden;
+}
+.breathing-container {
+  text-align: center;
+}
+.breathing-container h1 {
+  font-size: 40px;
+}
+.breathing-container p {
+  font-size: 30px;
+}
+.breathing-container button {
+  font-size: 20px;
+  margin: 0 20px;
+}
